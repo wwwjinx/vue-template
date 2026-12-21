@@ -1,5 +1,7 @@
 # Vue 模板
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 基于 Vue 3 的前端项目模板，使用 TypeScript、Vite、Pinia 和基于文件的路由。
 
 ## 技术栈
